@@ -1,32 +1,26 @@
 class Solution {
 public:
     vector<int> sequentialDigits(int low, int high) {
-        vector<int> ans;
-        int minDigit=to_string(low).size();
-        int maxDigit=to_string(high).size();
+        int start;
+        int l=low;
+        while(l>0){
+            start=l;
+            l/=10;
 
+        }
+        vector<int>ans;
+        int digit;
         for(int i=1;i<=9;i++){
-            int num=i;
-            int next=i+1;
-            
-            while(to_string(num).size()<minDigit && next<=9){
-                num=num*10+next;
-                next++;
-            }
-             while (to_string(num).size()<=maxDigit && next <= 9) {
-                if (num >= low && num <= high) {
-                    ans.push_back(num);
-                }
-                num = num * 10 + next;
-                next++;
-            }
-            if (to_string(num).size() >= minDigit && to_string(num).size() <= maxDigit) {
-                if (num >= low && num <= high) {
-                    ans.push_back(num);
+            digit=i;
+            for(int j=i+1;j<10;j++){
+                digit=digit*10+j;
+
+                if(digit>=low && digit<=high){
+                    ans.push_back(digit);
                 }
             }
         }
-        sort(ans.begin(), ans.end());
+        sort(ans.begin(),ans.end());
         return ans;
     }
 };
