@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3876-construct-uniform-parity-array-ii](https://github.com/DevangGarg2006/DSA-practice/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/DevangGarg2006/DSA-practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3903-smallest-stable-index-i](https://github.com/DevangGarg2006/DSA-practice/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/DevangGarg2006/DSA-practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -502,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1140-stone-game-ii](https://github.com/DevangGarg2006/DSA-practice/tree/master/1140-stone-game-ii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/DevangGarg2006/DSA-practice/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3903-smallest-stable-index-i](https://github.com/DevangGarg2006/DSA-practice/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/DevangGarg2006/DSA-practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Manacher
 |  |
 | ------- |
